@@ -4,8 +4,8 @@
 [![rank](https://make.fun/badge/u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287/LNT199/makefun-job-in-2027/rank.svg)](https://make.fun/bounty/u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287)
 [![reward](https://make.fun/badge/u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287/LNT199/makefun-job-in-2027/reward.svg)](https://make.fun/bounty/u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287)
 
-One line predicting what AI does to a radiologist's job by 2027: 900 scans a shift, signed off in seconds.
-Then a malpractice lawyer subpoenas the 4-second audit log behind one missed tumor.
+By 2027, a radiologist signs 900 AI scans a shift, and the job is mostly keeping pace with the machine.
+Then a lawyer subpoenas her 4-second audit log over the tumor the AI missed.
 
 ## Run it
 
